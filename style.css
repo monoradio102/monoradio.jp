@@ -41,8 +41,6 @@ h2{margin:0;font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppe
 .work .pic{position:relative;display:block;aspect-ratio:4/3;background:var(--tile);overflow:hidden;border-radius:2px}
 .work .pic img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .25s}
 @media (hover:hover){.work .pic:hover img{opacity:.86}}
-.work .pic .sprite{position:absolute;left:50%;top:50%;height:78%;aspect-ratio:1;transform:translate(-50%,-50%);
-  background-size:1000% 400%;background-position:0 0;image-rendering:pixelated}
 .line{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:18px}
 .work h3{margin:0;font-size:15px;font-weight:600;letter-spacing:.04em}
 .date{font:11px/1 var(--mono);letter-spacing:.08em;color:var(--faint);white-space:nowrap}
