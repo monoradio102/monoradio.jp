@@ -33,6 +33,10 @@ img{display:block;width:100%;height:auto}
 .brand b{width:117px;height:13px;margin-top:3px;background:currentColor;-webkit-mask:url(../img/wordmark.svg) center/contain no-repeat;mask:url(../img/wordmark.svg) center/contain no-repeat}
 .top nav a{font:12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-left:28px}
 .top nav a:hover{color:var(--text)}
+.top .side{display:flex;align-items:center}
+.top .cta{margin-left:32px;padding:9px 16px;border:1px solid rgba(143,196,255,.45);border-radius:2px;
+  font:13px/1 var(--sans);letter-spacing:.12em;color:var(--text);text-decoration:none;background:rgba(7,8,10,.35);transition:border-color .2s,box-shadow .2s}
+.top .cta:hover{border-color:var(--glow);box-shadow:0 0 14px rgba(143,196,255,.25)}
 
 /* hero: the photo's black is the page's black (#07080a), so the square photo sits on the right and runs into
    the page; the title sits low on the left like a gallery caption */
@@ -92,6 +96,7 @@ footer a:hover{color:var(--text)}
 @media (max-width:600px){
   .top,main,.hero,footer{padding-left:20px;padding-right:20px}
   .top nav{display:none}
+  .top .cta{margin-left:0;padding:8px 12px;font-size:12px}
   .hero .cap{padding-bottom:8px}
   .wide{margin-top:80px}
   .poem{padding:110px 0 100px}
@@ -103,7 +108,10 @@ footer a:hover{color:var(--text)}
 <body>
 <header class="top">
   <a class="brand" href="../" aria-label="モノラジオ商会 トップ"><i aria-hidden="true"></i><b aria-hidden="true"></b></a>
-  <nav><a href="#about">About</a><a href="#data">Data</a><a href="#links">Links</a></nav>
+  <div class="side">
+    <nav><a href="#about">About</a><a href="#data">Data</a><a href="#links">Links</a></nav>
+    <a class="cta" href="https://monoradio.booth.pm/items/9279174">ご予約はこちら</a>
+  </div>
 </header>
 
 <section class="hero">
